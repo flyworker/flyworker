@@ -5,7 +5,8 @@
 I founded **MegaNova AI**, the enterprise AI platform. We ship:
 
 - **[LibraOS](https://libraos.com)**: describe an AI app, build it with AI, deploy it to the cloud or your own infrastructure.
-- **[AgentD](https://libraos.com/agentd/)**: a supervised software factory for Claude Code and Codex. Free locally.
+- **[LibraOS Engine](https://libraos.com/engine/)**: runs and supervises coding agents (Claude Code, Codex, opencode) on your machines, with a goal, a check and a budget for every task. Free locally.
+- **[LibraOS Next](https://github.com/libraos/next)**: a bring-your-own-key IDE for coding agents on macOS, Windows and Linux, with a phone app on the way.
 - **[MegaNova Cloud](https://meganova.ai)**: 100+ LLMs behind one OpenAI-compatible API.
 - **[veil-detect](https://huggingface.co/libraos/veil-detect)**: open-source PII detection before text leaves the machine.
 
@@ -15,6 +16,9 @@ Before MegaNova, I founded **SwanChain**, an AI DePIN network with **1,000+ GPU 
 
 | Project | Focus |
 | --- | --- |
+| [LibraOS Next](https://github.com/libraos/next) | IDE for coding agents: chat, code and hand tasks to LibraOS Engine workers. |
+| [LibraOS Engine](https://github.com/libraos/engine) | Runs and coordinates coding agents on your machines: binaries, installer and docs. |
+| [LibraOS Skills](https://github.com/libraos/skills) and [Plugins](https://github.com/libraos/plugins) | Skills and plugins for LibraOS Next. |
 | [LibraOS SDK](https://github.com/libraos/sdk) | Partner SDK, compatible with Anthropic Managed Agents. |
 | [LibraOS Stack](https://github.com/libraos/stack) | Reference docker-compose deployment. |
 | [LibraOS Cookbook](https://github.com/libraos/cookbook) | Recipes for legaltech, healthcare and finance. |
